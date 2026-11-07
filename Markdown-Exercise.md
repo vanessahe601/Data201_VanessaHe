@@ -31,7 +31,7 @@ Lists of places i want to go:
 
 -Swizerland
 
-## Link of a music I like
+## Link to a song I like
 
 [music](https://www.youtube.com/watch?v=zw9EVo6r5Gs)
 
