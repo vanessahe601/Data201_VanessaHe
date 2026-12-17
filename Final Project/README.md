@@ -1,5 +1,7 @@
 Is Your Major Enough to Predict Whether You Code at Work?
+
 DATA 201 Final Project — Path C, Random Forest Classification
+
 Prediction question
 Among graduates with non-computing majors, how much does adding occupation, employer sector, and employer size to college major improve recall when predicting who spends at least 10% of a typical workweek programming or developing systems or applications?
 Main finding
